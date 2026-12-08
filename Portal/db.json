@@ -1,0 +1,34 @@
+{
+  "Friends": [
+    {
+      "id": "1",
+      "name": "Sriya",
+      "image": "https://i.pinimg.com/1200x/4a/2c/09/4a2c097113d839aa3581652ed28e131d.jpg",
+      "alias": "Yudhishthira"
+    },
+    {
+      "name": "Anusha",
+      "image": "https://i.pinimg.com/236x/ce/5e/82/ce5e82652346ee8a4326bf76fe9dc0fe.jpg",
+      "alias": "Bhima",
+      "id": "2"
+    },
+    {
+      "name": "Anu",
+      "image": "https://www.epoojastore.com/image/catalog/devotional-articles-images/lord-vinayaka.jpg",
+      "alias": "Arjun",
+      "id": "4YspgB3"
+    },
+    {
+      "name": "Hemapriya",
+      "image": "https://m.media-amazon.com/images/I/81U9jalRAUL._AC_UF894,1000_QL80_.jpg",
+      "alias": "Nakula",
+      "id": "OPcSPxX"
+    },
+    {
+      "name": "TharaSri",
+      "image": "https://m.media-amazon.com/images/I/51KoswJ3fKL._AC_UF894,1000_QL80_.jpg",
+      "alias": "Sahadeva",
+      "id": "NTZYNtm"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    padding: 35px 20px;
+    background: linear-gradient(135deg, #eef2ff, #e0f2fe);
+}
+
+/* Header */
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header h1 {
+    color: #1e293b;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+/* Form */
+
+.form-container {
+    max-width: 480px;
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(15, 23, 42, 0.1);
+}
+
+.form-container h2 {
+    text-align: center;
+    color: #334155;
+    margin-bottom: 25px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    outline: none;
+    font-size: 15px;
+    background: #f8fafc;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 10px rgba(99, 102, 241, 0.2);
+}
+
+/* Save Button */
+
+.save-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.save-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
+}
+
+/* Friends Heading */
+
+.list-heading {
+    text-align: center;
+    margin: 40px 0 25px;
+    color: #1e293b;
+    font-size: 28px;
+}
+
+/* Friends Container */
+
+.friends-container {
+    width: 100%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+/* Individual Friend Card */
+
+.friends-container .friend-card {
+    background: white;
+    padding: 25px;
+    border-radius: 17px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
+    transition: 0.3s;
+}
+
+.friends-container .friend-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(15, 23, 42, 0.15);
+}
+
+.friends-container img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #dbeafe;
+    margin: 15px 0;
+}
+
+.friends-container p {
+    color: #475569;
+    font-size: 15px;
+    margin: 12px 0;
+}
+
+/* Delete and Update Buttons */
+
+.friends-container button {
+    padding: 10px 20px;
+    margin: 10px 5px 0;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.friends-container button[id^="delete"] {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.friends-container button[id^="delete"]:hover {
+    transform: translateY(-3px);
+    background: #991b1b;
+}
+
+.friends-container button[id^="update"] {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+.friends-container button[id^="update"]:hover {
+    transform: translateY(-3px);
+    background: #1d4ed8;
+}
+
+.friends-container button:active {
+    transform: scale(0.95);
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .form-container {
+        padding: 25px 20px;
+    }
+
+    .friends-container {
+        grid-template-columns: 1fr;
+    }
+}

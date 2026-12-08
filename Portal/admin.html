@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends Management - Admin</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>Admin Dashboard</h1>
+        <p>Manage Your Friends Information</p>
+    </div>
+
+    <div class="form-container">
+
+        <h2>Friend Details</h2>
+
+        <input type="hidden" id="id">
+
+        <div class="input-group">
+            <label for="name">Friend Name</label>
+            <input type="text" placeholder="Enter name" id="name">
+        </div>
+
+        <div class="input-group">
+            <label for="link">Image URL</label>
+            <input type="text" placeholder="Paste image link" id="link">
+        </div>
+
+        <div class="input-group">
+            <label for="alias">Alias Name</label>
+            <input type="text" placeholder="Enter alias name" id="alias">
+        </div>
+
+        <button class="save-btn" onclick="saveData()">Save Friend</button>
+
+    </div>
+
+    <h2 class="list-heading">Friends List</h2>
+
+    <div id="container" class="friends-container"></div>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>
