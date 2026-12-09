@@ -1,17 +1,18 @@
+
 async function searchData() {
-    let res=await fetch("http://localhost:3000/Friends")
-    try{
-        if(!res.ok){
+    try {
+        let res = await fetch("http://localhost:3000/Friends");
+        if (!res.ok) {
             throw new Error("Data not found");
         }
-        let data=await res.json()
-        //console.log(data);
+        let data = await res.json();
         showData(data);
-    }catch(error){
+
+    } catch (error) {
         console.log(error.message);
     }
-    
 }
+
 
 async function showData(data) {
 
@@ -107,7 +108,7 @@ async function saveData() {
             throw new Error("updating issue")
         }
         alert("data updated successfully...")
-    }catch{error}{
+    }catch(error){
         console.log(error.message)
     }
 

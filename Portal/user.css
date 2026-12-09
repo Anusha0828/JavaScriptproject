@@ -14,11 +14,11 @@ body {
     padding: 40px 25px;
 }
 
-/* Page Header */
+/* Header */
 
 .page-header {
     text-align: center;
-    margin-bottom: 45px;
+    margin-bottom: 30px;
 }
 
 .page-header h1 {
@@ -45,7 +45,7 @@ body {
     gap: 22px;
 }
 
-/* Individual Friend Card */
+/* Friend Card */
 
 .friends-container > div {
     min-width: 0;
@@ -59,7 +59,7 @@ body {
     animation: fadeIn 0.6s ease;
 }
 
-/* Card Hover Effect */
+/* Card Hover */
 
 .friends-container > div:hover {
     transform: translateY(-8px);
@@ -112,15 +112,13 @@ body {
     }
 }
 
-/* Large Screens */
+/* Responsive */
 
 @media (max-width: 1100px) {
     .friends-container {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
-
-/* Tablets */
 
 @media (max-width: 750px) {
     .friends-container {
@@ -131,8 +129,6 @@ body {
         font-size: 30px;
     }
 }
-
-/* Mobile Screens */
 
 @media (max-width: 480px) {
     body {

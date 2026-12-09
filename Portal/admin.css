@@ -6,6 +6,8 @@
     font-family: 'Segoe UI', Arial, sans-serif;
 }
 
+/* Background */
+
 body {
     min-height: 100vh;
     padding: 35px 20px;
@@ -19,15 +21,19 @@ body {
     margin-bottom: 30px;
 }
 
-.header h1 {
+.header h1,
+.page-header h1 {
     color: #1e293b;
     font-size: 36px;
-    margin-bottom: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
 }
 
-.header p {
+.header p,
+.page-header p {
     color: #64748b;
     font-size: 16px;
+    margin-top: 10px;
 }
 
 /* Form */
@@ -38,7 +44,8 @@ body {
     padding: 35px;
     background: white;
     border-radius: 18px;
-    box-shadow: 0 10px 35px rgba(15, 23, 42, 0.1);
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
 }
 
 .form-container h2 {
@@ -108,42 +115,62 @@ body {
 
 .friends-container {
     width: 100%;
+    max-width: 1450px;
     margin: auto;
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 22px;
 }
 
-/* Individual Friend Card */
+/* Friend Card */
 
 .friends-container .friend-card {
+    min-width: 0;
     background: white;
-    padding: 25px;
-    border-radius: 17px;
+    padding: 25px 15px;
+    border-radius: 18px;
     text-align: center;
     box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
     border: 1px solid #e2e8f0;
-    transition: 0.3s;
+    transition: all 0.3s ease;
+    animation: fadeIn 0.6s ease;
 }
 
 .friends-container .friend-card:hover {
-    transform: translateY(-7px);
-    box-shadow: 0 15px 30px rgba(15, 23, 42, 0.15);
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.15);
 }
 
+/* Friend Image */
+
 .friends-container img {
-    width: 120px;
-    height: 120px;
+    width: 125px;
+    height: 125px;
     object-fit: cover;
     border-radius: 50%;
     border: 4px solid #dbeafe;
     margin: 15px 0;
+    transition: 0.3s ease;
 }
+
+.friends-container .friend-card:hover img {
+    border-color: #6366f1;
+    transform: scale(1.05);
+}
+
+/* Friend Details */
 
 .friends-container p {
     color: #475569;
     font-size: 15px;
     margin: 12px 0;
+    line-height: 1.5;
+}
+
+.friends-container p:first-of-type {
+    color: #1e293b;
+    font-size: 18px;
+    font-weight: 700;
 }
 
 /* Delete and Update Buttons */
@@ -182,18 +209,54 @@ body {
     transform: scale(0.95);
 }
 
-/* Responsive */
+/* Animation */
 
-@media (max-width: 600px) {
-    .header h1 {
-        font-size: 28px;
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
     }
 
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+    .friends-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 750px) {
+    .friends-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .header h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 600px) {
     .form-container {
         padding: 25px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 25px 15px;
     }
 
     .friends-container {
         grid-template-columns: 1fr;
+    }
+
+    .header h1 {
+        font-size: 26px;
     }
 }
