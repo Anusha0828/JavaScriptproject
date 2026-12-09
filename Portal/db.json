@@ -3,32 +3,32 @@
     {
       "id": "1",
       "name": "Sriya",
-      "image": "Portal/images/Sriya.jpeg",
+      "image": "https://student-ty2v.onrender.com/images/Sriya.jpeg",
       "alias": "Yudhishthira"
     },
     {
+      "id": "2",
       "name": "Anusha",
-      "image": "Portal/images/anusha.jpeg",
-      "alias": "Bhima",
-      "id": "2"
+      "image": "https://student-ty2v.onrender.com/images/anusha.jpeg",
+      "alias": "Bhima"
     },
     {
+      "id": "4YspgB3",
       "name": "Anu",
-      "image": "Portal/images/anu.jpeg",
-      "alias": "Arjun",
-      "id": "4YspgB3"
+      "image": "https://student-ty2v.onrender.com/images/anu.jpeg",
+      "alias": "Arjun"
     },
     {
+      "id": "OPcSPxX",
       "name": "Hemapriya",
-      "image": "Portal/images/hema.jpeg",
-      "alias": "Nakula",
-      "id": "OPcSPxX"
+      "image": "https://student-ty2v.onrender.com/images/hema.jpeg",
+      "alias": "Nakula"
     },
     {
+      "id": "NTZYNtm",
       "name": "TharaSri",
-      "image": "Portal/images/Thara.jpeg",
-      "alias": "Sahadeva",
-      "id": "NTZYNtm"
+      "image": "https://student-ty2v.onrender.com/images/Thara.jpeg",
+      "alias": "Sahadeva"
     }
   ]
 }
