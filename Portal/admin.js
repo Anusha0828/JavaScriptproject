@@ -61,6 +61,7 @@ async function deleteData(id){
         console.log(error.message)
     }
 }
+
 async function updateData(id){
     let fid=document.getElementById("id");
     let fname=document.getElementById("name");
@@ -82,6 +83,7 @@ async function updateData(id){
     }
 
 }
+
 async function saveData() {
     let fid=document.getElementById("id").value;
     let fname=document.getElementById("name").value;
@@ -112,4 +114,5 @@ async function saveData() {
     }
   
 }
+
 document.addEventListener("DOMContentLoaded",searchData);
