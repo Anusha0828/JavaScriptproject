@@ -1,7 +1,7 @@
 
 async function searchData() {
     try {
-        let res = await fetch("http://localhost:3000/Friends");
+        let res = await fetch("https://portal-api-91x5.onrender.com/Friends");
         if (!res.ok) {
             throw new Error("Data not found");
         }
@@ -12,7 +12,6 @@ async function searchData() {
         console.log(error.message);
     }
 }
-
 
 async function showData(data) {
 
@@ -52,7 +51,7 @@ async function showData(data) {
 }
 
 async function deleteData(id){
-    let res=await fetch(`http://localhost:3000/Friends/${id}`,{"method":"DELETE"})
+    let res=await fetch(`https://portal-api-91x5.onrender.com/Friends/${id}`,{"method":"DELETE"})
     try{
         if(!res.ok){
             throw new Error("Error while deleting data")
@@ -67,7 +66,7 @@ async function updateData(id){
     let fname=document.getElementById("name");
     let image=document.getElementById("link");
     let alias=document.getElementById("alias");
-    let res=await fetch(`http://localhost:3000/Friends/${id}`)
+    let res=await fetch(`https://portal-api-91x5.onrender.com/Friends/${id}`)
     try{
         if(!res.ok){
         throw new Error("Updating error")
@@ -94,7 +93,7 @@ async function saveData() {
         "alias":alias
     }
     let fData = fid ? "PUT" : "POST"
-    let url=fid?`http://localhost:3000/Friends/${fid}`: "http://localhost:3000/Friends"
+    let url=fid?`https://portal-api-91x5.onrender.com/Friends/${fid}`: "https://portal-api-91x5.onrender.com/Friends"
 
     let res=await fetch(url,{
         "method":fData,
@@ -111,8 +110,6 @@ async function saveData() {
     }catch(error){
         console.log(error.message)
     }
-
-
-    
+  
 }
 document.addEventListener("DOMContentLoaded",searchData);

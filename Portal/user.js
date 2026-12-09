@@ -1,5 +1,5 @@
 async function displayData() {
-    let res = await fetch("http://localhost:3000/Friends")
+    let res = await fetch("https://portal-api-91x5.onrender.com/Friends")
     try {
         if (!res.ok) {
             throw new Error("data not getting...");
